@@ -1,6 +1,6 @@
-# grates (development version)
+# grates 1.8.3
 
-* Internal changes only.
+* Internal correctness changes.
 
 # grates 1.8.2
 
